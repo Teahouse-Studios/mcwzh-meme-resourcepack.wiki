@@ -2,7 +2,7 @@
 
 这个Wiki可能会记录梗体中文资源包的使用方法，以及梗体中文资源包的梗的出处。
 
-* [](/梗体中文出处列表)
-* [](/打包脚本使用方法)
+* [梗体中文出处列表](/lakejason0/mcwzh-meme-resourcepack/wiki/梗体中文出处列表)
+* [打包脚本使用方法](/lakejason0/mcwzh-meme-resourcepack/wiki/打包脚本使用方法)
 
 过会儿再来看吧。
