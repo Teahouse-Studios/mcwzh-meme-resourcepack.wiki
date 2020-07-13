@@ -4,5 +4,6 @@
 
 * [梗体中文出处列表](/lakejason0/mcwzh-meme-resourcepack/wiki/梗体中文出处列表)
 * [打包脚本使用方法](/lakejason0/mcwzh-meme-resourcepack/wiki/打包脚本使用方法)
+* [模块结构文档](/lakejason0/mcwzh-meme-resourcepack/wiki/模块结构文档)
 
 过会儿再来看吧。
