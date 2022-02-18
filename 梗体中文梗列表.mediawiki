@@ -473,7 +473,7 @@
 * “潜影盒”（Shulker Box）的机翻。
 
 ; 神奇水管
-* 出自《黑塔利亚》，代指Minecraft里的铁栏杆。<s>[[User:Lakejason0|Lakejason0]]：“我能估摸着猜到是什么，但是我决定不说”</s>
+* 出自《黑塔利亚》，代指Minecraft里的铁栏杆。<s>Lakejason0：“我能估摸着猜到是什么，但是我决定不说”</s>
 
 ; 时间都去哪了
 * 出自王铮亮《时间都去哪了》，代指Minecraft里的时钟。
@@ -615,7 +615,7 @@
 
 ; 用户名梗
 * Minecraft Wiki或MCBBS论坛上存在的用户名指代游戏里各种方块/物品。
-** “玄素”代指下界合金，“Lakejason0”代指淡蓝色染料，“Lxazl5770”代指光灵箭，“Ftylollipop”代指钻石剑，“Ff98sha”代指铁镐，“叉剋岛”代指“XeKr”，“海螺螺”代指鹦鹉螺壳，“土球球”代指黏土球<del>与前面一个是CP关系</del>，“SkyEye FAST”代指林地探险家地图，“HLDoramon”代指狼，“IcyPhantom”代指幻翼，“User:铁桶”<del>就是铁桶</del>。（待补充）
+** “玄素”代指下界合金，“Lakejason0”代指淡蓝色染料，“Lxazl5770”代指光灵箭，“Ftylollipop”代指钻石剑，“Ff98sha”代指铁镐，“叉剋岛”代指“XeKr”，“海螺螺”代指鹦鹉螺壳，“土球球”代指黏土球<del>与前面一个是CP关系</del>，“SkyEye FAST”代指林地探险家地图，“HLDoroWolf”代指狼，“IcyPhantom”代指幻翼，“User:铁桶”<del>就是铁桶</del>。（待补充）
 
 ; 幽谷百合
 * “铃兰”（Lily of the Valley）的基翻。
